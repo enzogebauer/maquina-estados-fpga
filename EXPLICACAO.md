@@ -402,18 +402,3 @@ A linha `add wave /tb_pratica2/dut/estado` mostra o nome do estado atual na form
 3. Em Hardware Setup, escolha USB-Blaster.
 4. Clique em Add File e escolha `output_files/praticaN.sof`.
 5. Marque Program/Configure e clique em Start.
-
-## 5. O que foi verificado e o que falta
-
-| Item | Situação |
-|---|---|
-| Simulação funcional das práticas 2, 3 e 7 no ModelSim | Feita, 0 erros em todas |
-| Simulação funcional da prática extra (Morse) | Feita com o simulador nvc (VHDL-2008), 0 erros. **Ainda não rodada no ModelSim** |
-| Compilação da prática extra no Quartus | **Não feita**: não há `.sof` em `pratica_extra/output_files`. Compilar antes de gravar. |
-| Pinos novos da prática extra (KEY2, SW3, SW4, HEX1) | Tirados do manual da DE0-CV; conferir no Pin Planner |
-| Compilação completa no Quartus, gerando os `.sof` | Feita, 0 erros em todas |
-| Gravação na placa e teste com LEDs, botões e display | **Não feita** |
-| Motor de passo real ligado ao GPIO (prática 2) | **Não feito** |
-| Simulação pelo menu RTL Simulation do Quartus | **Não testada** |
-
-Antes da apresentação, cada equipe deve gravar suas práticas na placa e conferir o comportamento descrito em "Na placa".
